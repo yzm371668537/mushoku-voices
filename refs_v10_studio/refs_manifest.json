@@ -1,0 +1,190 @@
+{
+  "version": "v10.3",
+  "updatedAt": "2026-12-08T01:18:51.755Z",
+  "audioDir": "v10_3",
+  "totalVoices": 126,
+  "cdnPrimary": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/v10_3",
+  "cdnBackup": "https://testingcf.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/v10_3",
+  "refs": {
+    "ref_roxy_calm": {
+      "file": "refs_v10_studio/ref_roxy_calm.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_roxy_calm.mp3",
+      "dur": 9.76,
+      "f0": 269,
+      "nf": 0,
+      "highPct": 12.6,
+      "ref_text": "やはり無詠唱で魔術を使うのは簡単ではありませんね。修練を続けるとしましょう。ここは不思議なところですね、いろいろな場所。"
+    },
+    "ref_roxy_warm": {
+      "file": "refs_v10_studio/ref_roxy_warm.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_roxy_warm.mp3",
+      "dur": 11.13,
+      "f0": 272,
+      "nf": 0,
+      "highPct": 23.77,
+      "ref_text": "ブエナ村での生活は本当に幸せでした。ルディはとても才能に溢れていましたし、パウロさんもゼニスさんも温かく接してくれました。"
+    },
+    "ref_roxy_shy": {
+      "file": "refs_v10_studio/ref_roxy_shy.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_roxy_shy.mp3",
+      "dur": 12.43,
+      "f0": 276,
+      "nf": 0,
+      "highPct": 12.86,
+      "ref_text": "私は小さくて至らない師匠ですが、ルディよりも長く生きている分だけ頑丈です。もたれてくださっても構いません。辛いことでも二人で分ければきっと。"
+    },
+    "ref_roxy_fluster": {
+      "file": "refs_v10_studio/ref_roxy_fluster.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_roxy_fluster.mp3",
+      "dur": 10.71,
+      "f0": 311,
+      "nf": 0,
+      "highPct": 10.74,
+      "ref_text": "なぜこの人形がここに。こう見えても水王級魔術師ですので叩き落とします。いや、邪魔です。"
+    },
+    "ref_eris_k_proud": {
+      "file": "refs_v10_studio/ref_eris_k_proud.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_eris_k_proud.mp3",
+      "dur": 9.88,
+      "f0": 356,
+      "nf": 0,
+      "highPct": 14.95,
+      "ref_text": "じゃあ私も寝るから。じゃあね、ルーデウス、おやすみ。また明日からよろしく。ここならルーデウスの最強魔術を見れるのね。"
+    },
+    "ref_eris_k_shy": {
+      "file": "refs_v10_studio/ref_eris_k_shy.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_eris_k_shy.mp3",
+      "dur": 11.25,
+      "f0": 374,
+      "nf": 0,
+      "highPct": 17.67,
+      "ref_text": "特別にエリスって呼ぶことを許してあげるわ。特別なんだからね。様は要らないわよ、エリスでいいわ。わかってるわ、それにルーデウスには。"
+    },
+    "ref_eris_k_tsun": {
+      "file": "refs_v10_studio/ref_eris_k_tsun.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_eris_k_tsun.mp3",
+      "dur": 16.29,
+      "f0": 311,
+      "nf": 0,
+      "highPct": 12.39,
+      "ref_text": "嘘よ、もう暴言は吐かないわ。読めないわよ、ならアンタが全部やればいいじゃない。早く授業を進めなさい。ルーデウスもまだまだね。わかってるわ、それにルーデウスには。"
+    },
+    "ref_eris_k_cry": {
+      "file": "refs_v10_studio/ref_eris_k_cry.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_eris_k_cry.mp3",
+      "dur": 11.72,
+      "f0": 279,
+      "nf": 0,
+      "highPct": 15.49,
+      "ref_text": "大丈夫。さっきのあの女がその、何か言ってて。あのオルステッドとかいうのが治癒魔術で。"
+    },
+    "ref_eris_a_husky": {
+      "file": "refs_v10_studio/ref_eris_a_husky.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_eris_a_husky.mp3",
+      "dur": 11.49,
+      "f0": 306,
+      "nf": 0,
+      "highPct": 15.87,
+      "ref_text": "この間十五歳になったの。家族よ、ルーデウス、私の家族になりなさい。関係なんて何でもいいわ。つまり一緒に寝ましょうってこと、前に約束した。"
+    },
+    "ref_eris_a_cool": {
+      "file": "refs_v10_studio/ref_eris_a_cool.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_eris_a_cool.mp3",
+      "dur": 15.07,
+      "f0": 298,
+      "nf": 0,
+      "highPct": 14.2,
+      "ref_text": "あんたはそこで隠れてるといいわ。ごめんなさい、取り逃したわ。子供が無事ならいいわ。ルーデウスよりすごい魔術師なんていないわ。わかったわ、そこまで言うならついてきなさい！"
+    },
+    "ref_eris_a_fierce": {
+      "file": "refs_v10_studio/ref_eris_a_fierce.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_eris_a_fierce.mp3",
+      "dur": 10.95,
+      "f0": 259,
+      "nf": 0,
+      "highPct": 18.62,
+      "ref_text": "前置きはいいわ、言いなさい。誰が死んだの？間違いないのね。ルーデウス、座って。それでどうする？うるさい、少しひ。"
+    },
+    "ref_syl_f_cool": {
+      "file": "refs_v10_studio/ref_syl_f_cool.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_syl_f_cool.mp3",
+      "dur": 10.3,
+      "f0": 237,
+      "nf": 0,
+      "highPct": 15.9,
+      "ref_text": "ないんだ、見逃してあげてほしい。彼は悪くないと言っているだろう。いいからその手を離せ。それともここにいる全員、保健室送りになりたいのか。"
+    },
+    "ref_syl_f_shy": {
+      "file": "refs_v10_studio/ref_syl_f_shy.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_syl_f_shy.mp3",
+      "dur": 10.07,
+      "f0": 272,
+      "nf": 0,
+      "highPct": 8.62,
+      "ref_text": "それでその、ルーデウス君。相談なんだけど、転移事件の調査を僕にも手伝わせてほしいんだ。君は嫌かな。"
+    },
+    "ref_syl_f_panic": {
+      "file": "refs_v10_studio/ref_syl_f_panic.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_syl_f_panic.mp3",
+      "dur": 11.12,
+      "f0": 320,
+      "nf": 0,
+      "highPct": 14.78,
+      "ref_text": "どうしよう。ちょ、ちょっと待って。つまりその、ザノバ君と一緒に女の子を監禁してるってこと。どうなの。"
+    },
+    "ref_syl_m_warm": {
+      "file": "refs_v10_studio/ref_syl_m_warm.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_syl_m_warm.mp3",
+      "dur": 13.79,
+      "f0": 272,
+      "nf": 0,
+      "highPct": 7.43,
+      "ref_text": "あとそういえば、僕がルディに出会ったきっかけもお湯だったね。ほら、僕が道で泥玉をかけられて、ルディがそれをお湯で流してくれてさ。うん、ブエナ村の大きな木。"
+    },
+    "ref_syl_m_shy": {
+      "file": "refs_v10_studio/ref_syl_m_shy.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_syl_m_shy.mp3",
+      "dur": 12.46,
+      "f0": 324,
+      "nf": 0,
+      "highPct": 13.46,
+      "ref_text": "アリエル様。はい、行ってきます。下着、アリエル様が選んでくれた新品。効いてきたら我慢しなくてもいいからね。ちょっと緊張しちゃって。"
+    },
+    "ref_syl_m_upset": {
+      "file": "refs_v10_studio/ref_syl_m_upset.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_syl_m_upset.mp3",
+      "dur": 11.05,
+      "f0": 269,
+      "nf": 0,
+      "highPct": 8.32,
+      "ref_text": "待ってください。ごめんね、ノルンちゃん、僕のために。でも大丈夫だから、ありがとう。ちょっと混乱してたけど、ロキシーさんはルディを助けてくれたんだよね。"
+    },
+    "ref_syl_c_happy": {
+      "file": "refs_v10_studio/ref_syl_c_happy.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_syl_c_happy.mp3",
+      "dur": 8.65,
+      "f0": 324,
+      "nf": 0,
+      "highPct": 3.47,
+      "ref_text": "どうしたの行きそうなんだけできるかねなんかわかんない友達と遊んだことないから。"
+    },
+    "ref_syl_c_timid": {
+      "file": "refs_v10_studio/ref_syl_c_timid.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_syl_c_timid.mp3",
+      "dur": 10.15,
+      "f0": 334,
+      "nf": 0,
+      "highPct": 3.94,
+      "ref_text": "ああ、ごめんねでも僕僕ルディーのこと嫌いになったわけじゃないよなんかわかんない友達と遊んだことないから。"
+    },
+    "ref_syl_c_cry": {
+      "file": "refs_v10_studio/ref_syl_c_cry.mp3",
+      "url": "https://gcore.jsdelivr.net/gh/yzm371668537/mushoku-voices@main/refs_v10_studio/ref_syl_c_cry.mp3",
+      "dur": 10.05,
+      "f0": 368,
+      "nf": 0,
+      "highPct": 1.8,
+      "ref_text": "ルディ、この頃また変だよ なんかげ やだ どこにも行かない。"
+    }
+  }
+}
